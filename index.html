@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="This is description of my page">
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdjzVPe83zZJ2tUOvj7wWYIRc1Pd8IFSqThhS8Cmyo0g&s=10" type="image/x-icon">
+    <title>HTML learning</title>
+    
+    <!-- canonical,UTM, Open graph and robot tags are some of very important tags in head tag of html -->
+
+     <meta property="og:title" content="Best clg in nagpur">
+     <meta property="og:description" content="we provide best education">
+     <meta property="og:image" content="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjTaIW18OY6Yf9Lw7GB0xTwMoHjnQNUGhtBdR4yS3yIg&s=10">
+
+     <!-- Above open graph is used when sharing links of websites it shows preview of sites -->
+
+  </head>
+  <body>
+    <h1>Hello</h1>
+    <h2>Hello</h2>
+    <h3>Hello</h3>
+    <h4>Hello</h4>
+    <h5>Hello</h5>
+    <h6>Hello</h6>
+    <!-- There are 6 types of heading in html . h1 to h6 ,largest to smallest -->
+    <hr>
+    <!-- <hr />
+    tag is used for horizontal line. it is self closing. -->
+    <p>My name is Vinay and I am CSE student.</p>
+    <p>I go to engineering college for studying</p>
+    <!-- paragraph tag contains content. -->
+     <p><abbr title="cascading style sheet">CSS</abbr> is used for styling websites.</p>
+    <hr>
+    <p><b>Suraj</b> is one of my very close friend.</p>
+    <p>Khushank is also one of my close <b>friend.</b></p>
+    <p><i>Dosa</i> is one of my favorite food.</p>
+    <p>I would like to become a rich <u>crorepati.</u></p>
+    <!-- NOTE:-bold tag is used for making text bold italic tag is used for making
+    text italic underline tag is used to underlying a text. -->
+    <hr>
+    <p><strong>Red pandas</strong> are very cute.</p>
+    <p><em>Ramtek</em> is a very beautiful city.</p>
+    <!-- strong tag can be used in place of bold tag. em(emphasize ) tag can be used
+    in place of italic tag. strong and em tag provide better readability for
+    browser. -->
+    <hr>
+    <p>2 <sup>2</sup>=4</p>
+    <p>CO <sub>2</sub>=Carbon dioxide</p>
+    <!-- superscript tag is used for adding something to power and subscript tag is
+    used for adding to bottom. -->
+    <hr>
+    <p>Lorem ipsum dolor sit amet.</p>
+    <!-- lorem is used for generating random text. -->
+    <hr>
+    <ul>
+      <li>books</li>
+      <li>pen</li>
+      <li>pencil</li>
+      <li>bag</li>
+    </ul>
+    <ol>
+      <li>Vinay</li>
+      <li>Suraj</li>
+      <li>Ricky</li>
+      <li>Khushank</li>
+    </ol>
+
+    <ol reversed>
+      <li>Vinay</li>
+      <li>Suraj</li>
+      <li>Ricky</li>
+      <li>Khushank</li>
+    </ol>
+
+    <!-- There are 3 types of list tags. ordered,unordered and descriptive list.
+    attributes can be added to tags . like reversed attribute to ordered list .
+    it reverses the list. -->
+    <dl>
+        <dt>TCP</dt>
+        <dd>it is a transport layer protocol.</dd>
+        <dt>congestion</dt>
+        <dd>Refers to transfer of packets more than the network can handle</dd>
+    </dl>
+    <hr>
+    <a target="_blank"
+      href="https://gemini.google.com/app?is_sa=1&is_sa=1&android-min-version=301356232&ios-min-version=322.0&campaign_id=bkws&utm_source=sem&utm_medium=paid"
+      >click here</a
+    >
+    <a href="tel:9011616122">call me</a>
+    <a href="mailto:vinay08@gmail.com">mail me</a>
+    <a href="/ducks.JPG.jpg" download="image">download file</a>
+    <!-- anchor tag is used for links,calling , mail and downloading files. -->
+    <hr>
+    <details>
+      <summary>Click for more information</summary>
+      <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Similique,
+        quis.
+      </p>
+    </details>
+    <hr>
+    <label for="select_branch">choose your branch</label>
+    <select name="branch" id="select_branch">
+      <option value="CSE">computer science</option>
+      <option value="Mech">mechanical engineerign</option>
+      <option value="ece">electronics and telecommunication</option>
+    </select>
+    <!-- id: Controls the user experience on the screen (like making the dropdown
+    expand when the label is clicked). name + value: The secret package
+    (name=value) sent to the server behind the scenes. 
+    space is not allowed in id. underscore or hyphen is used.
+    -->
+
+    <hr>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTraHg3N9NH93vg9IFLrXsyh3_1dXWd_8FSB897SnxLsg&s=10" alt="image not found" height="200"> <br>
+    <img src="/ducks.JPG.jpg" alt="image not found" height="200">
+    <!-- image tag is used for uploading images to website. -->
+     <br>
+
+    <video src="./messi.mp4.mp4" autoplay loop controls muted height="300" width="200">messi </video>
+
+    <br>
+    <audio src="./audio.mp4.mp3" controls></audio> <br>
+
+    <hr>
+    <table>
+        <thead><tr>
+            <th>class</th>
+            <th>Name</th>
+            <th>marks</th>
+        </tr>
+    </thead>
+        
+        <tbody>
+            <tr>
+            <td>A</td>
+            <td>vinay</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>B</td>
+            <td>Radha</td>
+            <td>97</td>
+        </tr>
+        <tr>
+            <td>C</td>
+            <td>Ishan</td>
+            <td>55</td>
+        </tr>
+        </tbody>
+    </table> <br>
+
+    <hr>
+
+    <form>
+        <input type="text" required placeholder="Enter your name"> <br>
+        <input type="password" placeholder="Enter password"> <br>
+        <input type="email" placeholder="Enter email"> <br>
+        <input type="date"> <br>
+        <input type="checkbox" id="terms">
+        <label for="terms">I agree to terms and conditions</label>
+          <br>
+        <input type="radio" name="game"> football 
+        <input type="radio" name="game"> badminton
+        <input type="radio" name="game"> chess <br>
+        <button>submit</button>
+        <br>
+        <hr>
+        <a href="./courses.html">click here for courses</a>
+    </form>
+
+  </body>
+</html>
